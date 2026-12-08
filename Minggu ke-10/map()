@@ -1,0 +1,10 @@
+const dataProduk = [
+  { nama: "Kopi Susu Gula Aren", harga: 18000 },
+  { nama: "Americano", harga: 15000 },
+];
+
+const namaSaja = dataProduk.map(function (produk) {
+  return produk.nama;
+});
+
+console.log(namaSaja); // ["Kopi Susu Gula Aren", "Americano"]

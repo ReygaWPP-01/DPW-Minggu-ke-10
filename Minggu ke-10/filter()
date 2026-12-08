@@ -1,0 +1,5 @@
+const produkMurah = dataProduk.filter(function (produk) {
+  return produk.harga < 17000;
+});
+
+console.log(produkMurah); // [{ nama: "Americano", harga: 15000 }]

@@ -1,0 +1,8 @@
+<div class="mb-6">
+  <input
+    type="search"
+    id="search-produk"
+    placeholder="Cari produk..."
+    class="w-full max-w-md border border-gray-300 dark:border-gray-600 dark:bg-gray-800 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-primary"
+  />
+</div>

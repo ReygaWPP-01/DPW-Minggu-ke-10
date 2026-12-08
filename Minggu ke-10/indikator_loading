@@ -1,0 +1,16 @@
+async function muatDataProduk() {
+  const container = document.querySelector("#katalog-container");
+  if (container)
+    container.innerHTML = `<p class="col-span-full text-center py-8">Memuat produk...</p>`;
+
+  try {
+    const response = await fetch("assets/data/produk.json");
+    const data = await response.json();
+    dataProduk = data;
+    renderProduk(dataProduk);
+  } catch (error) {
+    console.error("Gagal memuat data produk:", error);
+    if (container)
+      container.innerHTML = `<p class="col-span-full text-center py-8 text-red-500">Gagal memuat produk.</p>`;
+  }
+}

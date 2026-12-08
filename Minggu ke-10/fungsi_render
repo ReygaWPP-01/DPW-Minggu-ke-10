@@ -1,0 +1,21 @@
+function renderProduk(daftarProduk) {
+  const container = document.querySelector("#katalog-container");
+  if (!container) return; // aman kalau halaman ini tidak punya container (ingat W09 Bagian 9)
+
+  container.innerHTML = ""; // kosongkan dulu (penting untuk render ULANG saat search/filter nanti)
+
+  daftarProduk.forEach(function (produk) {
+    const kartuHTML = `
+      <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+        <img src="${produk.gambar}" alt="${produk.nama}" class="w-full h-40 object-cover rounded-md mb-3">
+        <h3 class="font-semibold mb-1">${produk.nama}</h3>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mb-1">Kategori: ${produk.kategori}</p>
+        <p class="text-gray-700 dark:text-gray-300">${produk.deskripsi}</p>
+        <p class="font-semibold text-primary dark:text-secondary mt-2">Rp ${produk.harga.toLocaleString("id-ID")}</p>
+      </article>
+    `;
+    container.innerHTML += kartuHTML;
+  });
+}
+
+renderProduk(dataProduk); // panggil SEKALI saat halaman dimuat, tampilkan SEMUA produk

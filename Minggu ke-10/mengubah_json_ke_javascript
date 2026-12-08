@@ -1,0 +1,9 @@
+const objekJS = { nama: "Kopi Susu", harga: 18000 };
+
+// Object JS → teks JSON (untuk DIKIRIM ke tempat lain)
+const teksJSON = JSON.stringify(objekJS);
+console.log(teksJSON); // '{"nama":"Kopi Susu","harga":18000}' — perhatikan ini STRING, bukan object lagi!
+
+// Teks JSON → Object JS (untuk DIPAKAI di kode)
+const objekLagi = JSON.parse(teksJSON);
+console.log(objekLagi.nama); // "Kopi Susu" — sekarang bisa diakses seperti object biasa

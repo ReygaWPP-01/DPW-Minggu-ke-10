@@ -1,0 +1,5 @@
+const produkDicari = dataProduk.find(function (produk) {
+  return produk.nama === "Americano";
+});
+
+console.log(produkDicari); // { nama: "Americano", harga: 15000 }

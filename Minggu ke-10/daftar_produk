@@ -1,0 +1,5 @@
+const dataProduk = [
+  { nama: "Kopi Susu Gula Aren", harga: 18000, kategori: "Kopi Susu" },
+  { nama: "Americano", harga: 15000, kategori: "Kopi Hitam" },
+  { nama: "Es Kopi Kenangan", harga: 20000, kategori: "Kopi Susu" },
+];

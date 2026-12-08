@@ -1,0 +1,14 @@
+async function muatDataProduk() {
+  try {
+    const response = await fetch("assets/data/produk.json");
+    const data = await response.json();
+
+    dataProduk = data; // simpan ke variabel global supaya bisa dipakai search/filter/sort
+    renderProduk(dataProduk); // render begitu data sudah datang
+  } catch (error) {
+    console.error("Gagal memuat data produk:", error);
+  }
+}
+
+let dataProduk = []; // mulai KOSONG, akan diisi setelah fetch berhasil
+muatDataProduk();

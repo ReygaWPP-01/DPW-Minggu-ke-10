@@ -1,0 +1,9 @@
+const namaProdukMurah = dataProduk
+  .filter(function (produk) {
+    return produk.harga < 17000;
+  })
+  .map(function (produk) {
+    return produk.nama;
+  });
+
+console.log(namaProdukMurah); // ["Americano"]

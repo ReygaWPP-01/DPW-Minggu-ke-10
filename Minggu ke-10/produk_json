@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nama": "Kopi Susu Gula Aren",
+    "kategori": "Kopi Susu",
+    "harga": 18000,
+    "deskripsi": "Espresso, susu segar, gula aren asli.",
+    "gambar": "assets/img/kopi-susu-gula-aren.svg"
+  },
+  {
+    "id": 2,
+    "nama": "Americano",
+    "kategori": "Kopi Hitam",
+    "harga": 15000,
+    "deskripsi": "Espresso murni dengan air panas.",
+    "gambar": "assets/img/americano.svg"
+  },
+  {
+    "id": 3,
+    "nama": "Es Teh Manis",
+    "kategori": "Non-Kopi",
+    "harga": 5000,
+    "deskripsi": "Es teh manis yang menyegarkan, dengan takaran gula yang pas.",
+    "gambar": "https://i.pinimg.com/736x/f0/a9/51/f0a951781a04d783118554af8a5686b4.jpg"
+  }
+]

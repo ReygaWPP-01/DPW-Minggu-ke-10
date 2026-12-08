@@ -1,0 +1,18 @@
+const inputSort = document.querySelector("#sort-harga");
+
+inputSort.addEventListener("change", function () {
+  const opsiSort = inputSort.value;
+  let dataTerurut = [...dataProduk]; // SALIN array, JANGAN ubah data ASLI (lihat penjelasan di bawah)
+
+  if (opsiSort === "termurah") {
+    dataTerurut.sort(function (a, b) {
+      return a.harga - b.harga; // angka NEGATIF = a duluan, POSITIF = b duluan
+    });
+  } else if (opsiSort === "termahal") {
+    dataTerurut.sort(function (a, b) {
+      return b.harga - a.harga; // dibalik dari termurah
+    });
+  }
+
+  renderProduk(dataTerurut); // pakai LAGI function render yang sama!
+});

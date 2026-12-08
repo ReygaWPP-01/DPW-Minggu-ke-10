@@ -1,0 +1,4 @@
+console.log(dataProduk); // lihat seluruh array
+console.log(dataProduk[0]); // lihat produk pertama saja
+console.log(dataProduk[0].nama); // lihat property tertentu dari produk pertama
+console.log(dataProduk.length); // hitung jumlah produk

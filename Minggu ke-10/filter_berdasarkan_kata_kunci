@@ -1,0 +1,11 @@
+const inputSearch = document.querySelector("#search-produk");
+
+inputSearch.addEventListener("input", function () {
+  const kataKunci = inputSearch.value.toLowerCase(); // ubah jadi huruf kecil semua
+
+  const hasilPencarian = dataProduk.filter(function (produk) {
+    return produk.nama.toLowerCase().includes(kataKunci);
+  });
+
+  renderProduk(hasilPencarian); // pakai LAGI function render dari Bagian 4!
+});

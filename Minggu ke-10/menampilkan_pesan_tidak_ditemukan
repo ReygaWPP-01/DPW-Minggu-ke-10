@@ -1,0 +1,15 @@
+function renderProduk(daftarProduk) {
+  const container = document.querySelector("#katalog-container");
+  if (!container) return;
+
+  container.innerHTML = "";
+
+  if (daftarProduk.length === 0) {
+    container.innerHTML = `<p class="text-gray-500 col-span-full text-center py-8">Produk tidak ditemukan.</p>`;
+    return;
+  }
+
+  daftarProduk.forEach(function (produk) {
+    // ...kode render kartu, sama seperti Bagian 4...
+  });
+}

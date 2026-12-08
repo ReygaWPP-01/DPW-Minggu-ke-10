@@ -1,0 +1,25 @@
+const dataHobi = [
+  {
+    id: 1,
+    nama: "Menyusun Algoritma",
+    kategori: "Teknologi",
+    level: "Menengah",
+    deskripsi: "Suka menyusun algoritma dan memecahkan masalah secara logis.",
+  },
+  {
+    id: 2,
+    nama: "Belajar",
+    kategori: "Pendidikan",
+    level: "Menengah",
+    deskripsi: "Senang mempelajari ilmu dan pengetahuan baru.",
+  },
+  {
+    id: 3,
+    nama: "Music Producer",
+    kategori: "Musik",
+    level: "Pemula",
+    deskripsi: "Tertarik membuat, mengaransemen, dan memproduksi musik.",
+  },
+];
+
+console.table(dataHobi);
